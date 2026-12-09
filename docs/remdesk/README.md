@@ -7,3 +7,7 @@ Personal portable Windows x64 remote desktop based on [RustDesk](https://github.
 - CI: `.github/workflows/remdesk-windows.yml` builds the Windows x64 folder build and portable exe, unsigned, with SHA-256 sums, as a workflow artifact.
 
 All changes from upstream are listed in `UPSTREAM_CHANGES.md` (added in Phase 3).
+
+## Upstream CI files removed
+
+`ci.yml` and `flutter-ci.yml` are deleted on `main` because they build every platform on each pull request. `remdesk-windows.yml` replaces them for this fork. Other upstream workflows only run on tags, a schedule, or by hand.
